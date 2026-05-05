@@ -1,0 +1,11 @@
+# Cursor rules — canonical source is AGENTS.md
+# See also: .cursor/rules/project.md (new-format rules)
+# Keep in sync via: scripts/sync-llm-rules.sh
+
+This repository is a didactic showcase of LLM-assisted development. Read AGENTS.md for the full project context, conventions, and constraints before suggesting changes.
+
+Key rules:
+- No build step, no npm, no bundler. three.js comes from a CDN import map.
+- ES Modules only. No CommonJS, no global THREE variable.
+- Application code lives in src/. Do not scatter files outside that directory.
+- Comments only when the WHY is non-obvious.

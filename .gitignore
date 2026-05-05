@@ -1,0 +1,12 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/settings.json
+*.swp
+*.swo
+
+# If a build step is ever added
+dist/
+node_modules/
